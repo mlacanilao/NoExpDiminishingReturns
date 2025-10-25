@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <title>No Exp Diminishing Returns</title>
+  <id>omegaplatinum.elin.noexpdiminishingreturns</id>
+  <author>OmegaPlatinum</author>
+  <loadPriority>100</loadPriority>
+  <description>
+    Removes or adjusts diminishing returns when gaining experience based on stat level.
+    ステータスレベルに基づく経験値の減衰を無効化または調整します。
+
+    [h1] Features [/h1]
+    [list]
+    [*] Allows configuring how much diminishing returns affect experience gain.
+    [*] Always calculates XP as if the skill were a specific level (default: 1).
+    [*] Higher configured levels result in stronger experience reduction.
+    [*] For example, setting the simulated level to 100 means XP is always reduced as if the skill were level 100.
+    [*] Does not modify any other XP or leveling formulas.
+    [/list]
+
+    [h1] Compatibility [/h1]
+    This mod works with existing save files.
+
+    [h1] Requirements [/h1]
+    This mod requires the [b]Mod Options[/b] mod only for accessing the Config menu. The core functionality of this mod will still work without it. Please subscribe to the [b]Mod Options[/b] mod for menu-based configuration:
+    [list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341]https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341[/url]
+    [/list]
+
+    [h1] Configuration Variables [/h1]
+
+    [h2] Simulated Skill Level for Diminishing Returns [/h2]
+    Always calculate experience gain as if the skill level is this value, regardless of the actual skill level.
+    Higher values result in stronger diminishing returns and lower experience gain.
+    For example, setting this to 100 means XP is always reduced as if the skill were level 100.
+    [code] Default: 1 [/code]
+
+    [h1] Configuration File Location [/h1]
+    [code] Steam\steamapps\common\Elin\BepInEx\config\omegaplatinum.elin.noexpdiminishingreturns.cfg [/code]
+
+    Supports Game Version: 0.23.129
+
+    [h1] 特徴 [/h1]
+    [list]
+    [*] 経験値の減衰効果をどの程度適用するかを設定できます。
+    [*] 常に特定のスキルレベルとして経験値を計算します（初期値: 1）。
+    [*] 高いレベルを設定すると、より強い減衰が適用されます。
+    [*] たとえば、シミュレートされたレベルを100に設定すると、常にスキルレベル100の減衰が適用されます。
+    [*] 他の経験値やレベルアップの処理には影響しません。
+    [/list]
+
+    [h1] 互換性 [/h1]
+    このMODは既存のセーブデータと完全に互換性があります。
+
+    [h1] 必須MOD [/h1]
+    このMODは [b]Mod Options[/b] MOD が必要です。ただし、Config メニューにアクセスするためだけです。主要な機能はこれなしでも動作します。[b]Mod Options[/b] MOD をサブスクライブするには、以下のリンクを参照してください：
+    [list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341]https://steamcommunity.com/sharedfiles/filedetails/?id=3381182341[/url]
+    [/list]
+
+    [h1] 設定変数 [/h1]
+
+    [h2] Simulated Skill Level for Diminishing Returns [/h2]
+    実際のスキルレベルに関係なく、この値であるかのように経験値獲得量を計算します。
+    値が高いほど経験値の減衰が強くなり、得られる経験値が少なくなります。
+    たとえば、100 に設定すると、常にスキルレベル 100 として減衰が適用されます。
+    [code] デフォルト: 1 [/code]
+
+    [h1] 設定ファイルの場所 [/h1]
+    [code] Steam\steamapps\common\Elin\BepInEx\config\omegaplatinum.elin.noexpdiminishingreturns.cfg [/code]
+
+    対応ゲームバージョン: 0.23.129
+  </description>
+  <tags>General, Balance</tags>
+  <visibility>Public</visibility>
+  <version>0.23.129</version>
+</Meta>
